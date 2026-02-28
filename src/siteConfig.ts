@@ -26,7 +26,7 @@ const siteConfig: SiteConfig = {
         badge: 'Laatusertifioitu',
         ctaPrimary: 'Pyydä tarjous',
         ctaSecondary: 'Soita heti:',
-        backgroundImage: '/hero-bg.jpg',
+        backgroundImage: '/fixed-bg-jyväskylä.png',
     },
 
     // 3. ABOUT / COMPANY DESCRIPTION
